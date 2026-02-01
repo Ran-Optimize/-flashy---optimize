@@ -1,0 +1,5 @@
+{
+  "name": "Optimize Agency - Report Generator",
+  "description": "A high-end marketing report generator for Optimize Agency. Extracts metrics from dashboard screenshots and generates visual performance reports with automated commission calculation.",
+  "requestFramePermissions": []
+}
